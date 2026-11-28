@@ -15,6 +15,7 @@ With 150–200 students per mock exam, score handling carried real risks:
 - **Repetitive work:** raw data had to be reformatted by hand for presentation slides each time.
 
 ## What it does (3 tools in one)
+![Data validation — mismatches auto-flagged in yellow](screenshot-validation.png
 1. **Data-integrity double-check** — cross-checks two score sets (A/B vs C/D columns) and
    auto-flags any mismatch, catching errors from duplicate identifiers like twins.
 2. **Wrong-answer ranking analyzer** — paste the grading data and instantly get the Top 10
